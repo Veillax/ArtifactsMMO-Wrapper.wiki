@@ -15,3 +15,11 @@
 * **Updated**
   * **Functions**
     * Updated indentation of line 444
+
+## 1.1.10 (November 12, 2024)
+
+**Patch**
+
+* **Updated**
+  * **Functions**
+    * Updated query construction in `api.account` methods for bank and GE
