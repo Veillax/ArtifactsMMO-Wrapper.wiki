@@ -2,7 +2,7 @@
 
 ## 2.1.1-rc1 (November 13, 2024)
 
-**Patch**
+**Release Candidate**
 
 * **Added**
   * **Functionality**
