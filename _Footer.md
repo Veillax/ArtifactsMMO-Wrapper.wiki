@@ -1,1 +1,1 @@
-<center>Made with ❤️ by Veillax</center>
+Made with ❤️ by Veillax
