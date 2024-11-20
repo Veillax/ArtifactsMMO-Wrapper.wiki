@@ -1,7 +1,7 @@
 <h1>Home</h1>
 <h3><a href="https://github.com/Veillax/ArtifactsMMO-Wrapper/wiki">Artifacts MMO Wrapper</a></h3>
 
-<details open> 
+<details> 
   <summary><h2>Release 1</h2></summary>
   <ul style="list-style: none; padding: 0; margin: 0;"> 
     <li><a href="https://github.com/Veillax/ArtifactsMMO-Wrapper/wiki/Release-Notes-v1.1.0" style="font-size: 22px;">Release Notes v1.1.0</a></li>
