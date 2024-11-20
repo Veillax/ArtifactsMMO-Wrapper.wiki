@@ -6,4 +6,4 @@
 
 * **Updated**
   * **Cooldowns**
-    * Adjusted cooldowns to support Z suffix for Python<=3.10
+    * Adjusted cooldowns to support Z suffix for Python<=3.10 (@benliew68)
