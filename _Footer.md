@@ -1,0 +1,1 @@
+<span style="display: block; text-align: center;">Made with ❤️ by Veillax</span>
