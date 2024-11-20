@@ -3,7 +3,6 @@
 
 <details>
   <summary><h2>Release 1</h2></summary>
-  <p>
     <a href="https://github.com/Veillax/ArtifactsMMO-Wrapper/wiki/Release-Notes-v1.1.0" style="font-size: 22px;">Release Notes v1.1.0</a><br>
     <a href="https://github.com/Veillax/ArtifactsMMO-Wrapper/wiki/Patch-Notes-v1.1.1" style="font-size: 22px;">Patch Notes v1.1.1</a><br>
     <a href="https://github.com/Veillax/ArtifactsMMO-Wrapper/wiki/Patch-Notes-v1.1.2" style="font-size: 22px;">Patch Notes v1.1.2</a><br>
@@ -15,15 +14,12 @@
     <a href="https://github.com/Veillax/ArtifactsMMO-Wrapper/wiki/Patch-Notes-v1.1.8,-v1.1.9,-v1.1.10" style="font-size: 22px;">Patch Notes v1.1.8, v1.1.9, v1.1.10</a><br>
     <a href="https://github.com/Veillax/ArtifactsMMO-Wrapper/wiki/Release-Notes-v1.2.1" style="font-size: 22px;">Release Notes v1.2.1</a><br>
     <a href="https://github.com/Veillax/ArtifactsMMO-Wrapper/wiki/Patch-Notes-v1.2.2" style="font-size: 22px;">Patch Notes v1.2.2</a>
-  </p>
 </details>
 <details>
   <summary><h2>Release 2</h2></summary>
-  <p>
     <a href="https://github.com/Veillax/ArtifactsMMO-Wrapper/wiki/Release-Notes-v2.1.1%E2%80%90rc1" style="font-size: 22px;">Release Notes v2.1.1‐rc1</a><br>
     <a href="https://github.com/Veillax/ArtifactsMMO-Wrapper/wiki/Release-Notes-2.1.1%E2%80%90rc.2" style="font-size: 22px;">Release Notes 2.1.1‐rc.2</a><br>
     <a href="https://github.com/Veillax/ArtifactsMMO-Wrapper/wiki/Release-Notes-v2.1.1%E2%80%90rc.3" style="font-size: 22px;">Release Notes v2.1.1‐rc.3</a><br>
     <a href="https://github.com/Veillax/ArtifactsMMO-Wrapper/wiki/Release-Notes-v2.1.1%E2%80%90rc.4" style="font-size: 22px;">Release Notes v2.1.1‐rc.4</a><br>
     <a href="https://github.com/Veillax/ArtifactsMMO-Wrapper/wiki/Release-Notes-v2.1.1%E2%80%90rc.5" style="font-size: 22px;">Release Notes v2.1.1‐rc.5</a>
-  </p>
 </details>
