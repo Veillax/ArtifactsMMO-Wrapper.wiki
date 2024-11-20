@@ -11,7 +11,7 @@
     <li><a href="https://github.com/Veillax/ArtifactsMMO-Wrapper/wiki/Release-Notes-v2.1.1%E2%80%90rc.5" style="font-size: 22px;">Release Notes v2.1.1‐rc.5</a></li>
   </ul>
 </details>
-<details> 
+<details style="padding: 0; margin: 0;">
   <summary><h2>Release 1</h2></summary>
   <ul style="list-style: none; padding: 0; margin: 0;"> 
     <li><a href="https://github.com/Veillax/ArtifactsMMO-Wrapper/wiki/Release-Notes-v1.1.0" style="font-size: 22px;">Release Notes v1.1.0</a></li>
