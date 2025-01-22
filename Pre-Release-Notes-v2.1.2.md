@@ -2,7 +2,7 @@
 
 # Changelog
 
-## 2.2.1 (January 19, 2025)
+## 2.1.2 (January 19, 2025)
 
 **Pre Release**
 
